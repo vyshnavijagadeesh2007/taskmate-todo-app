@@ -199,17 +199,15 @@ export default function App() {
                       role="tab"
                       aria-selected={isSelected}
                       onClick={() => setActiveFilter(tab.id)}
-                      className={`inline-flex min-h-[36px] items-center gap-1.5 rounded-md px-3 py-1.5 text-xs font-medium transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 ${
-                        isSelected
-                          ? 'bg-white text-slate-900 shadow-xs'
-                          : 'text-slate-600 hover:text-slate-900'
-                      }`}
+                      className={`inline-flex min-h-[36px] items-center gap-1.5 rounded-md px-3 py-1.5 text-xs font-medium transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 ${isSelected
+                        ? 'bg-white text-slate-900 shadow-xs'
+                        : 'text-slate-600 hover:text-slate-900'
+                        }`}
                     >
                       <span>{tab.label}</span>
                       <span
-                        className={`font-mono text-[11px] tabular-nums ${
-                          isSelected ? 'text-blue-600' : 'text-slate-400'
-                        }`}
+                        className={`font-mono text-[11px] tabular-nums ${isSelected ? 'text-blue-600' : 'text-slate-400'
+                          }`}
                       >
                         {tab.count}
                       </span>
@@ -287,7 +285,7 @@ export default function App() {
 
       <footer className="border-t border-slate-200 bg-white">
         <div className="mx-auto flex max-w-5xl flex-col items-center justify-between gap-2 px-4 py-4 text-xs text-slate-500 sm:flex-row sm:px-6 lg:px-8">
-          <p>TaskMate · Personal Task Manager</p>
+          <p>TaskMate · Smart Task Manager</p>
           <p>Tasks are saved automatically in browser localStorage</p>
         </div>
       </footer>
