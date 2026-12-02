@@ -1,0 +1,6 @@
+{
+  "name": "TaskMate",
+  "description": "A modern, beginner-friendly To-Do List web application to add, edit, filter, and manage daily tasks with browser localStorage persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
